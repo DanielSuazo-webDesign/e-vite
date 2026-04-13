@@ -1,0 +1,98 @@
+.dragonforce{
+    position:relative;
+    width: 518px;
+    height: 30px;
+    top: -856px;
+    left: 662px;
+    text-align: center;
+    color: darkslategray;
+    border: auto dotted;
+    font-size: 70px;
+}
+
+.acdc{
+     width:1564px;
+    height: 785px;
+    background-color: #dac9a6;
+    position: relative;
+    top:-50px;
+    left: 173px;
+    margin: auto;
+    border: 3px dashed #901d56;
+}
+
+#background{
+    background-color:  rgba(240, 197, 89, 0.76);
+    height: 800px;
+    width: 800px;
+}
+
+.a7x{
+    background-color: #c4ffdf;
+    position: absolute;
+    top: 647px;
+    left: 1448px;
+    border: 4px dotted magenta;
+    height: 67px;
+    width: 208px;
+    font-size: 40px;
+}
+
+.wea{
+    position: absolute;
+    background-color: #8eedab;
+    font-size: 38px;
+    font-family: monospace;
+    top: 180px;
+    left: 1253px;
+    border: 2px dotted green;
+    width: 458px;
+    height: 19pc;
+    color: #0b681f;
+}
+
+.peru{
+    font-size: 27px;
+    position: absolute;
+    top: 188px;
+    left:759px;
+    background-color: #adf6b1;
+    border: double;
+    height: auto;
+    color: #2a7a2b;
+}
+
+.peru2{
+    
+    position: absolute;
+    top: 100px;
+    left: 782px;
+    background-color: #95ffac;
+    border: double;
+    height: 62px;
+    width: 328px;
+    font-size: 30px;
+    text-align: center;
+    color: #044c04;
+    
+}
+.peru3{
+    position: absolute;
+    width: 100px;
+    height: 100px;
+    top: 192px;
+    left: 243px;
+    
+}
+.peru4{
+    position: relative;
+    top: -587px;
+    left: 236px;
+}
+
+.peru5{
+    position: absolute;
+    top: 312px;
+    left: 1236px;
+
+}
